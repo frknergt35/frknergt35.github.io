@@ -3,46 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Retouva: Face & Photo Editor — Furkan Ergüt Portföy</title>
-  <meta name="description" content="Gizlilik odaklı, tamamen cihaz içi çalışan mobil portre ve fotoğraf düzenleme uygulaması. Google ML Kit kişi segmentasyonu, özel shader efektleri, kolaj ve öncesi/sonrası H.264 video dışa aktarma özellikleri sunar.">
+  <title>Retouva: Face & Photo Editor | Furkan Ergüt</title>
+  <meta name="description" content="Flutter/Dart ve Google ML Kit (cihaz içi kişi segmentasyonu) kullanılarak geliştirilen mobil portre ve fotoğraf düzenleme uygulaması. Özel shader filtreler, taslak kaydı, kolaj ve öncesi/sonrası H.264 video dışa aktarma özellikleri içerir.">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <header class="hero">
+  <header class="site-header">
     <div class="container">
-      <div><a class="back-link" href="../">← Tüm Projelere Dön</a></div>
-      <div class="hero-badge">Yapay Zekâ & Mobil • 2026</div>
+      <a class="back-link" href="../">← Projelere dön</a>
+      <div class="role-line">Yapay Zeka / Mobil · 2026</div>
       <h1>Retouva: Face & Photo Editor</h1>
-      <p class="lead">Gizlilik odaklı, tamamen cihaz içi çalışan mobil portre ve fotoğraf düzenleme uygulaması. Google ML Kit kişi segmentasyonu, özel shader efektleri, kolaj ve öncesi/sonrası H.264 video dışa aktarma özellikleri sunar.</p>
+      <p class="lead">Flutter/Dart ve Google ML Kit (cihaz içi kişi segmentasyonu) kullanılarak geliştirilen mobil portre ve fotoğraf düzenleme uygulaması. Özel shader filtreler, taslak kaydı, kolaj ve öncesi/sonrası H.264 video dışa aktarma özellikleri içerir.</p>
     </div>
   </header>
 
   <main class="container detail-wrap">
-    <div class="detail-grid">
-      <section class="info-box">
-        <h2>Öne Çıkan Özellikler &amp; Mimari</h2>
-        <div class="tags" style="margin-bottom:14px;"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Google ML Kit (On-Device AI)</span><span class="tag">Custom Shaders</span><span class="tag">Firebase Hosting</span></div>
-        <ul><li>Flutter/Dart ile geliştirilmiş, fotoğraf işleme ve Google ML Kit kişi segmentasyonunu cihaz içinde yürüten gizlilik odaklı mimari.</li><li>Özel GLSL shader tabanlı portre ve arka plan düzenleme, taslak yönetimi, yüksek kaliteli dışa aktarma ve öncesi/sonrası video üretimi.</li><li>React/Vite ve Firebase Hosting tabanlı ürün tanıtım web sitesi.</li></ul>
-      </section>
-      
-            <figure class="gallery-item" style="margin:0;">
-              <img src="../assets/retouva-showcase.png" alt="Retouva — Öncesi/Sonrası AI Segmentasyon & Portre Stüdyosu">
-              <figcaption class="gallery-cap">Retouva — Öncesi/Sonrası AI Segmentasyon & Portre Stüdyosu</figcaption>
+    <section class="info-box">
+      <h2>Teknik Özet</h2>
+      <div class="tags" style="margin-bottom:12px;"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Google ML Kit</span><span class="tag">GLSL Shaders</span><span class="tag">Firebase Hosting</span></div>
+      <ul><li>Fotoğraf işleme ve Google ML Kit kişi segmentasyonunu doğrudan telefon üzerinde çalıştıran Flutter/Dart mimarisi.</li><li>Özel GLSL shader tabanlı portre/arka plan düzenleme, taslak yönetimi ve öncesi/sonrası H.264 video üretimi.</li><li>React/Vite ve Firebase Hosting ile hazırlanmış ürün tanıtım web sitesi.</li></ul>
+    </section>
+    <div class="gallery-grid-3">
+            <figure class="gallery-item">
+              <img src="../assets/retouva-before.webp" alt="1. Orijinal portre (düzenleme öncesi)">
+              <figcaption class="gallery-cap">1. Orijinal portre (düzenleme öncesi)</figcaption>
             </figure>
-            <figure class="gallery-item" style="margin:0;">
-              <img src="../assets/retouva-after-coast.webp" alt="ML Kit Arka Plan Değiştirme Örneği">
-              <figcaption class="gallery-cap">ML Kit Arka Plan Değiştirme Örneği</figcaption>
+            <figure class="gallery-item">
+              <img src="../assets/retouva-after-coast.webp" alt="2. Google ML Kit kişi segmentasyonu ve arka plan değiştirme">
+              <figcaption class="gallery-cap">2. Google ML Kit kişi segmentasyonu ve arka plan değiştirme</figcaption>
             </figure>
-            <figure class="gallery-item" style="margin:0;">
-              <img src="../assets/retouva-after-style.webp" alt="Portre Stil & Renk Düzenleme Örneği">
-              <figcaption class="gallery-cap">Portre Stil & Renk Düzenleme Örneği</figcaption>
-            </figure>
-    </div>
+            <figure class="gallery-item">
+              <img src="../assets/retouva-after-style.webp" alt="3. Portre stil ve shader renk düzenleme">
+              <figcaption class="gallery-cap">3. Portre stil ve shader renk düzenleme</figcaption>
+            </figure></div>
   </main>
 
   <footer>
     <div class="container">
-      <a href="../">← Furkan Ergüt Tüm Projeler</a> • <a href="https://github.com/frknergt35" target="_blank" rel="noopener">GitHub</a> • <a href="https://www.linkedin.com/in/furkan-erg%C3%BCt-07b91a103/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="../">Tüm Projeler</a> · <a href="https://github.com/frknergt35" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:furkan.ergut34@gmail.com">furkan.ergut34@gmail.com</a>
     </div>
   </footer>
 </body>
