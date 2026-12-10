@@ -26,7 +26,7 @@ a:hover { text-decoration: underline; }
 }
 .site-header h1 { margin: 0 0 6px; font-size: clamp(24px, 3.4vw, 32px); font-weight: 700; color: var(--ink); }
 .role-line { font-size: 15px; font-weight: 600; color: var(--accent); margin-bottom: 10px; }
-.lead { margin: 0; max-width: 780px; color: var(--muted); font-size: 15.5px; }
+.lead { margin: 0; max-width: 820px; color: var(--muted); font-size: 15.5px; }
 .header-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 .btn {
   display: inline-flex; align-items: center; gap: 6px;
